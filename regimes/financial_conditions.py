@@ -113,7 +113,7 @@ def compute_financial_conditions(df):
 
     if w_sum == 0:
 
-        return pd.Series(0, index=df.index), 'NEUTRAL', 1.0
+        return pd.Series(0, index=df.index), 'NEUTRAL', 0.0
 
 
 
