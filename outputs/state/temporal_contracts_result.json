@@ -1,79 +1,79 @@
 {
   "schema_version": 1,
-  "run_id": "20261128_124721",
-  "reference_date": "2026-11-28",
-  "global_last_date": "2026-11-27",
-  "generated_at_utc": "2026-11-28T11:47:21.586941+00:00",
+  "run_id": "20261201_011139",
+  "reference_date": "2026-12-01",
+  "global_last_date": "2026-11-30",
+  "generated_at_utc": "2026-12-01T00:11:39.665844+00:00",
   "contracts_total": 15,
   "summary": {
-    "OK": 11,
-    "STALE": 3,
+    "OK": 6,
+    "STALE": 7,
     "PENDING": 0,
-    "INSUFFICIENT": 1,
+    "INSUFFICIENT": 2,
     "BLOCKED": 0
   },
   "by_contract": {
     "EQUITY_EOD": {
       "status": "OK",
-      "effective_date": "2026-11-27",
-      "expected_date": "2026-11-27",
+      "effective_date": "2026-11-30",
+      "expected_date": "2026-11-30",
       "lag_days": 0,
-      "coverage": 0.9944341372912802
+      "coverage": 0.9962894248608535
     },
     "INDEX_EOD_USA": {
       "status": "OK",
-      "effective_date": "2026-11-27",
-      "expected_date": "2026-11-27",
+      "effective_date": "2026-11-30",
+      "expected_date": "2026-11-30",
       "lag_days": 0,
       "coverage": 1.0
     },
     "INDEX_EOD_EUROPA": {
-      "status": "OK",
+      "status": "STALE",
       "effective_date": "2026-11-27",
-      "expected_date": "2026-11-27",
-      "lag_days": 0,
+      "expected_date": "2026-12-01",
+      "lag_days": 4,
       "coverage": 1.0
     },
     "INDEX_EOD_COMMODITY": {
       "status": "OK",
-      "effective_date": "2026-11-27",
-      "expected_date": "2026-11-27",
+      "effective_date": "2026-11-30",
+      "expected_date": "2026-11-30",
       "lag_days": 0,
       "coverage": 1.0
     },
     "INDEX_EOD_CURRENCY": {
       "status": "OK",
-      "effective_date": "2026-11-27",
-      "expected_date": "2026-11-27",
+      "effective_date": "2026-11-30",
+      "expected_date": "2026-11-30",
       "lag_days": 0,
       "coverage": 1.0
     },
     "VOLATILITY_INDEX": {
-      "status": "OK",
+      "status": "INSUFFICIENT",
       "effective_date": "2026-11-27",
-      "expected_date": "2026-11-27",
-      "lag_days": 0,
+      "expected_date": "2026-11-30",
+      "lag_days": 3,
       "coverage": 1.0
     },
     "RATE_YIELD": {
       "status": "OK",
-      "effective_date": "2026-11-27",
-      "expected_date": "2026-11-27",
+      "effective_date": "2026-11-30",
+      "expected_date": "2026-11-30",
       "lag_days": 0,
       "coverage": 1.0
     },
     "FUTURE_SETTLEMENT": {
-      "status": "OK",
-      "effective_date": "2026-11-27",
-      "expected_date": "2026-11-27",
-      "lag_days": 0,
+      "status": "STALE",
+      "effective_date": "2026-11-30",
+      "expected_date": "2026-12-01",
+      "lag_days": 1,
       "coverage": 1.0
     },
     "FX_DAILY_CUT": {
-      "status": "OK",
-      "effective_date": "2026-11-27",
-      "expected_date": "2026-11-27",
-      "lag_days": 0,
+      "status": "STALE",
+      "effective_date": "2026-11-30",
+      "expected_date": "2026-12-01",
+      "lag_days": 1,
       "coverage": 1.0
     },
     "SEC_13F": {
@@ -85,37 +85,37 @@
     },
     "FINRA_DARKPOOL": {
       "status": "STALE",
-      "effective_date": "2026-11-02",
-      "expected_date": "2026-11-09",
+      "effective_date": "2026-11-09",
+      "expected_date": "2026-11-16",
       "lag_days": 7,
       "coverage": 1.0
     },
     "SSGA_PRIMARY_FLOW": {
       "status": "STALE",
-      "effective_date": "2026-11-25",
-      "expected_date": "2026-11-27",
-      "lag_days": 2,
+      "effective_date": "2026-11-27",
+      "expected_date": "2026-11-30",
+      "lag_days": 3,
       "coverage": 1.0
     },
     "FRED_MACRO": {
       "status": "STALE",
-      "effective_date": "2026-11-25",
-      "expected_date": "2026-11-27",
-      "lag_days": 2,
+      "effective_date": "2026-11-27",
+      "expected_date": "2026-11-30",
+      "lag_days": 3,
       "coverage": 1.0
     },
     "CFTC_POSITION_FLOW": {
       "status": "OK",
-      "effective_date": "2026-11-17",
+      "effective_date": "2026-11-24",
       "expected_date": "2026-11-17",
       "lag_days": 0,
       "coverage": 1.0
     },
     "SEC_NPORT": {
-      "status": "OK",
+      "status": "STALE",
       "effective_date": "2026-06-30",
-      "expected_date": "2026-06-30",
-      "lag_days": 0,
+      "expected_date": "2026-09-30",
+      "lag_days": 92,
       "coverage": 1.0
     }
   }
