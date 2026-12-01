@@ -2,21 +2,21 @@
   "schema_version": 1,
   "artifact": {
     "path": "data/stock_prices.parquet",
-    "sha256": "dedeaeb4006f7294e41380e79d4cabe7f31807846064cc1b9850f892567a897a",
-    "bytes": 36168103,
-    "written_at": "2026-12-01T00:20:45.474176"
+    "sha256": "1247527314e18423c2ba8e900f29477a6c84b9d0b586f001aa9456ce7c39a433",
+    "bytes": 36160367,
+    "written_at": "2026-12-01T12:06:50.333236"
   },
   "producer": {
     "module": "src.utils",
     "function": "write_artifact_with_manifest",
-    "run_id": "20261201_011139",
+    "run_id": "20261201_125700",
     "source": "yahoo_european_cascade"
   },
   "content": {
-    "rows": 1293,
+    "rows": 1292,
     "cols": 3615,
     "n_tickers": 723,
-    "date_min": "2021-11-30",
+    "date_min": "2021-12-01",
     "date_max": "2026-11-30"
   },
   "temporal": {
@@ -26,35 +26,35 @@
     "last_date": "2026-11-30",
     "expected_session": "2026-11-30",
     "last_date_is_expected_session": true,
-    "pct_dup_last": 0.001704,
-    "close_nan_last": 135,
+    "pct_dup_last": 0.002774,
+    "close_nan_last": 2,
     "n_tickers_expected_last": 723,
-    "n_tickers_with_close_last": 588,
-    "n_tickers_missing_close_last": 135,
-    "coverage_pct_last": 0.813278,
+    "n_tickers_with_close_last": 721,
+    "n_tickers_missing_close_last": 2,
+    "coverage_pct_last": 0.997234,
     "last_row_is_partial": true,
-    "effective_session": "2026-11-27",
-    "coverage_pct_effective": 0.995851,
+    "effective_session": "2026-11-30",
+    "coverage_pct_effective": 0.997234,
     "effective_session_is_fallback": false,
     "status": "VALID_WITH_MISSING",
     "by_market": {
       "BME": {
         "n": 34,
         "last_closed_session": "2026-11-30",
-        "coverage_at_session": 0.558824,
-        "status": "VALID_WITH_MISSING"
+        "coverage_at_session": 1.0,
+        "status": "VALID"
       },
       "EURONEXT": {
         "n": 30,
         "last_closed_session": "2026-11-30",
-        "coverage_at_session": 0.433333,
-        "status": "VALID_WITH_MISSING"
+        "coverage_at_session": 1.0,
+        "status": "VALID"
       },
       "LSE": {
         "n": 86,
         "last_closed_session": "2026-11-30",
-        "coverage_at_session": 0.0,
-        "status": "PENDING"
+        "coverage_at_session": 1.0,
+        "status": "VALID"
       },
       "US_EQUITY": {
         "n": 539,
@@ -65,8 +65,8 @@
       "XETRA": {
         "n": 34,
         "last_closed_session": "2026-11-30",
-        "coverage_at_session": 0.558824,
-        "status": "VALID_WITH_MISSING"
+        "coverage_at_session": 1.0,
+        "status": "VALID"
       }
     }
   }

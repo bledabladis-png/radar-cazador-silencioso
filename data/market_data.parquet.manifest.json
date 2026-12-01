@@ -2,14 +2,14 @@
   "schema_version": 1,
   "artifact": {
     "path": "data/market_data.parquet",
-    "sha256": "ba5748aa2cc5cb3ba09572d9ade7d6d34c67e504aa78538760e00c2a2223ab00",
-    "bytes": 56814800,
-    "written_at": "2026-12-01T00:16:22.540992"
+    "sha256": "2e60e628ae60860a727611f32646f7403439f6e35cfde9f5c5746cae52fc6f49",
+    "bytes": 56814932,
+    "written_at": "2026-12-01T12:01:38.332337"
   },
   "producer": {
     "module": "src.utils",
     "function": "write_artifact_with_manifest",
-    "run_id": "20261201_011139",
+    "run_id": "20261201_125700",
     "source": "yahoo"
   },
   "content": {
@@ -26,15 +26,15 @@
     "last_date": "2026-11-30",
     "expected_session": "2026-11-30",
     "last_date_is_expected_session": true,
-    "pct_dup_last": 0.005415,
-    "close_nan_last": 7,
+    "pct_dup_last": 0.005357,
+    "close_nan_last": 2,
     "n_tickers_expected_last": 562,
-    "n_tickers_with_close_last": 555,
-    "n_tickers_missing_close_last": 7,
-    "coverage_pct_last": 0.987544,
+    "n_tickers_with_close_last": 560,
+    "n_tickers_missing_close_last": 2,
+    "coverage_pct_last": 0.996441,
     "last_row_is_partial": true,
     "effective_session": "2026-11-30",
-    "coverage_pct_effective": 0.987544,
+    "coverage_pct_effective": 0.996441,
     "effective_session_is_fallback": false,
     "status": "VALID_WITH_MISSING",
     "by_market": {
@@ -59,7 +59,7 @@
       "US_EQUITY": {
         "n": 562,
         "last_closed_session": "2026-11-30",
-        "coverage_at_session": 0.987544,
+        "coverage_at_session": 0.996441,
         "status": "VALID"
       },
       "XETRA": {
