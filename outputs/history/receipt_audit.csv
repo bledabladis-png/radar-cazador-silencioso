@@ -702,7 +702,7 @@ target_session,writer,status,receipt_date,csv_path
 2026-12-01,evidence_matrix,LAGGED,2026-11-30,outputs/history/evidence_matrix.csv
 2026-12-01,holdings_snapshots,SKIP,,outputs/history/holdings_snapshots.csv
 2026-12-01,macro_regime,OK,2026-12-01,outputs/history/macro_regime.csv
-2026-12-01,pcr_history,SKIP,,outputs/history/pcr_history.csv
+2026-12-01,pcr_history,OK,2026-12-01,outputs/history/pcr_history.csv
 2026-12-01,rs_internal,OK,2026-12-01,outputs/history/rs_internal.csv
 2026-12-01,sector_breadth,SKIP,,outputs/history/sector_breadth.csv
 2026-12-01,sector_breadth_momentum,LAGGED,2026-11-30,outputs/history/sector_breadth_momentum.csv
