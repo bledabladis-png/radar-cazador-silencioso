@@ -1,12 +1,12 @@
 sector,rank_actual,rank_change_5d,rank_change_10d,rank_change_20d,lectura_5d,lectura_10d,lectura_20d
-XLK,11,0,0,1,Estable,Estable,Estable
-XLF,8,2,2,1,Estable,Estable,Estable
-XLV,10,5,8,7,Fuerte deterioro,Fuerte deterioro,Fuerte deterioro
-XLE,3,-7,-7,-6,Fuerte mejora,Fuerte mejora,Fuerte mejora
-XLY,7,3,2,3,Fuerte deterioro,Estable,Fuerte deterioro
-XLP,6,4,3,0,Fuerte deterioro,Fuerte deterioro,Estable
-XLI,4,-4,-4,-4,Fuerte mejora,Fuerte mejora,Fuerte mejora
-XLB,9,2,2,7,Estable,Estable,Fuerte deterioro
+XLK,11,0,0,0,Estable,Estable,Estable
+XLF,9,2,3,2,Estable,Fuerte deterioro,Estable
+XLV,10,5,5,7,Fuerte deterioro,Fuerte deterioro,Fuerte deterioro
+XLE,6,-4,-4,-3,Fuerte mejora,Fuerte mejora,Fuerte mejora
+XLY,5,1,2,1,Estable,Estable,Estable
+XLP,4,1,2,-2,Estable,Estable,Estable
+XLI,2,-7,-6,-6,Fuerte mejora,Fuerte mejora,Fuerte mejora
+XLB,7,1,0,5,Estable,Estable,Fuerte deterioro
 XLU,1,0,0,0,Estable,Estable,Estable
-XLRE,5,2,1,0,Estable,Estable,Estable
-XLC,2,-7,-7,-9,Fuerte mejora,Fuerte mejora,Fuerte mejora
+XLRE,3,1,-1,-2,Estable,Estable,Estable
+XLC,8,0,-1,-2,Estable,Estable,Estable
