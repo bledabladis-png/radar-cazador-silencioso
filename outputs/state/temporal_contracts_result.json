@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "run_id": "20261203_060217",
+  "run_id": "20261203_100403",
   "reference_date": "2026-12-03",
   "global_last_date": "2026-12-02",
-  "generated_at_utc": "2026-12-03T05:02:17.946548+00:00",
+  "generated_at_utc": "2026-12-03T09:04:03.109636+00:00",
   "contracts_total": 15,
   "summary": {
-    "OK": 7,
-    "STALE": 7,
+    "OK": 8,
+    "STALE": 6,
     "PENDING": 0,
     "INSUFFICIENT": 1,
     "BLOCKED": 0
@@ -18,7 +18,7 @@
       "effective_date": "2026-12-02",
       "expected_date": "2026-12-02",
       "lag_days": 0,
-      "coverage": 0.9944341372912802
+      "coverage": 0.9925788497217068
     },
     "INDEX_EOD_USA": {
       "status": "OK",
@@ -91,17 +91,17 @@
       "coverage": 1.0
     },
     "SSGA_PRIMARY_FLOW": {
-      "status": "STALE",
-      "effective_date": "2026-12-01",
+      "status": "OK",
+      "effective_date": "2026-12-02",
       "expected_date": "2026-12-02",
-      "lag_days": 1,
+      "lag_days": 0,
       "coverage": 1.0
     },
     "FRED_MACRO": {
       "status": "STALE",
-      "effective_date": "2026-11-30",
+      "effective_date": "2026-12-01",
       "expected_date": "2026-12-02",
-      "lag_days": 2,
+      "lag_days": 1,
       "coverage": 1.0
     },
     "CFTC_POSITION_FLOW": {
