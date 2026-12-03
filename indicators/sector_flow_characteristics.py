@@ -16,7 +16,7 @@ import pandas as pd
 
 import numpy as np
 
-from src.utils import get_col
+# from src.utils import get_col
 
 
 
@@ -159,23 +159,11 @@ def compute_sector_flow_characteristics(flow_csv_path, price_df):
 
 
         try:
-
-            close = get_col(price_df, sector, 'Close').dropna()
-
-        except KeyError:
-
-            continue
-
-        if len(close) >= 21:
-
-            price_ret_5d = close.iloc[-1] / close.iloc[-6] - 1
-
-            price_ret_20d = close.iloc[-1] / close.iloc[-21] - 1
-
-        else:
-
+            from indicators.momentum import compute_price_momentum
+            price_ret_5d = float(compute_price_momentum(price_df, sector, window=5).iloc[-1])
+            price_ret_20d = float(compute_price_momentum(price_df, sector, window=20).iloc[-1])
+        except (KeyError, IndexError, ValueError, TypeError):
             price_ret_5d = np.nan
-
             price_ret_20d = np.nan
 
 
