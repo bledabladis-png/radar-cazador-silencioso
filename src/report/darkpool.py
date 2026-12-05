@@ -38,7 +38,7 @@ def render_darkpool(darkpool_data, reference_date=None, temporal_meta=None):
     )
     if _date_line:
         out.append(_date_line)
-    out.append("*Nota: FINRA publica datos de ATS con retraso regulatorio de 2 a 4 semanas. Los datos pueden estar desfasados por diseno.*\n")
+    out.append("*Nota: FINRA publica datos de ATS con retraso regulatorio de 2 a 4 semanas (lag estructural). Los datos pueden estar desfasados por diseno. lag mide el retraso frente a la publicacion esperada de FINRA; antiguedad mide los dias naturales totales respecto al run.*\n")
 
     week = darkpool_data.get('week', 'N/A')
     if week != 'N/A':

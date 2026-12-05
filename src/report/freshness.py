@@ -191,6 +191,13 @@ def _render_session_alignment():
                "CURRENT con antiguedad < umbral no implica que la sesion "
                "esperada este disponible; puede aparecer LAGGED sin "
                "contradiccion.*\n\n")
+    out.append("*Definicion de metricas temporales: lag representa los dias de "
+               "retraso respecto a la publicacion esperada segun el calendario "
+               "regulatorio de la fuente (p. ej. FINRA publica con 14d de demora "
+               "estructural; un lag de 7d indica 7 dias de retraso sobre la "
+               "ventana esperada). Antiguedad representa los dias naturales "
+               "transcurridos desde la fecha del dato hasta la sesion de "
+               "ejecucion (reference_date).*\n\n")
     return out
 
 

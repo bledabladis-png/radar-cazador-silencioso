@@ -49,7 +49,7 @@ def render_sintesis_senales(macro_regime, financial_regime,
 
     # 3. Condiciones financieras o liquidez (si es relevante)
     if financial_regime in ('HIGH_STRESS', 'EXTREME_STRESS'):
-        resumen.append(f"- **Condiciones financieras: {financial_regime}** — condiciones financieras elevadas. El crédito se reporta por separado en Alertas de Divergencia (HYG/LQD). La liquidez real (FRED) se reporta en el Resumen de Regímenes.")
+        resumen.append(f"- **Condiciones financieras: {financial_regime}** - condiciones financieras elevadas (score agregado; no implica consenso entre componentes; verificar Signal Consistency en Resumen de Regimenes). El credito se reporta por separado en Alertas de Divergencia (HYG/LQD). La liquidez real (FRED) se reporta en el Resumen de Regimenes.")
     elif financial_regime == 'ESTRECHA':
         resumen.append("- **Condiciones financieras: ESTRECHA** — señales financieras en territorio restrictivo.")
 
