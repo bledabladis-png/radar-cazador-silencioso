@@ -78,7 +78,7 @@ def render_darkpool(darkpool_data, reference_date=None, temporal_meta=None):
         try:
             d = pd.Timestamp(week)
             age = (_ref - d).days
-            out.append(f"- **Semana FINRA:** {week} (retraso: {age} dias)\n")
+            out.append(f"- **Semana FINRA:** {week} (antigüedad real: {age} dias respecto al run, lag regulatorio estructural)\n")
         except (ValueError, TypeError, OSError):
             out.append(f"- **Semana FINRA:** {week}\n")
     else:

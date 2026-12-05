@@ -378,7 +378,7 @@ def test_render_darkpool_usa_reference_date():
     ref = datetime(2026, 9, 30, 10, 0, 0)
     out = render_darkpool(dp_data, reference_date=ref)
     joined = ''.join(out)
-    assert 'retraso: 15 dias' in joined, joined
+    assert 'antigüedad real: 15 dias' in joined, joined
 
 
 def test_render_sentimiento_usa_reference_date():
