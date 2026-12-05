@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "temporal_contract_version": "FU-021-5-v2",
-  "effective_date": "2026-12-03",
-  "expected_date": "2026-12-03",
+  "effective_date": "2026-12-04",
+  "expected_date": "2026-12-04",
   "coverage": 0.9944341372912802,
   "futures_status": "OK",
   "mte_state": "VALID",
   "scenario": "RECESSION",
-  "confidence": 0.36750372175787505,
-  "msi": 40.23157990390709,
-  "ipi": 18.58364363343265,
-  "srs": 0.30572956421707076,
-  "shs": -0.3798463142422526,
-  "cls": 0.1818590727883953,
-  "ips": -0.628327127331347,
-  "pending": "CRISIS"
+  "confidence": 0.41127835347949165,
+  "msi": 45.137591889061575,
+  "ipi": 20.76744854316745,
+  "srs": 0.37492878207520386,
+  "shs": -0.2386089164590391,
+  "cls": 0.23204650580844233,
+  "ips": -0.584651029136651,
+  "pending": null
 }
