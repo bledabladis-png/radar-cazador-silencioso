@@ -276,6 +276,13 @@ def render_flujo_posicional_nport(nport_position_change_data):
                    "instrumentos legados de filings historicos. El "
                    "reporte no valida cotizacion, negociabilidad ni "
                    "valor de mercado actual de cada posicion.*\n")
+        try:
+            fechas_obs = nport_position_change_data['REPORT_DATE'].dropna().unique()
+            if len(fechas_obs) > 0:
+                obs_strs = [f.strftime('%Y-%m-%d') if hasattr(f, 'strftime') else str(f)[:10] for f in fechas_obs]
+                out.append(f"*Corte de observacion de posiciones: {', '.join(sorted(obs_strs))} (tenencias de cartera; periodo no sincronizado con flujos N-PORT-P).*\n")
+        except Exception:
+            pass
         out.append("| Fecha observacion | Fecha presentacion | Fondo | Activo | ISIN | Balance Previo | Balance Actual | Cambio | % Cambio |\n")
         out.append("|-------------------|---------------------|-------|--------|-------|----------------|----------------|--------|-----------|\n")
         for _, row in nport_position_change_data.iterrows():
@@ -356,19 +363,61 @@ def render_qqq_nport_flow(qqq_nport_flow_data):
     if qqq_nport_flow_data is not None and not qqq_nport_flow_data.empty:
         out.append("## Flujo de Participaciones QQQ (NPORT-P)\n")
         out.append("*Fuente: SEC NPORT-P Item B.6. Frecuencia trimestral.*\n")
-        try:
-            report_date_str = str(qqq_nport_flow_data.iloc[0].get('report_date', 'N/A'))
-            if report_date_str != 'N/A' and len(report_date_str) >= 7:
-                year_month = pd.Timestamp(report_date_str)
-                quarter = (year_month.month - 1) // 3 + 1
-                out.append(f"*Trimestre: Q{quarter} {year_month.year}*\n")
-        except (ValueError, TypeError, AttributeError):
-            pass
-        out.append("| Mes | Ventas (M$) | Redenciones (M$) | Flujo Neto (M$) |\n")
-        out.append("|-----|-------------|------------------|-----------------|\n")
-        for _, row in qqq_nport_flow_data.iterrows():
-            out.append(f"| {int(row['month'])} | {row['sales']/1e6:,.2f} | {row['redemptions']/1e6:,.2f} | {row['net_flow']/1e6:,.2f} |\n")
-        out.append("\n")
+
+        # Agrupar por report_date para desglosar trimestres/filings por separado
+        group_cols = []
+        if 'report_date' in qqq_nport_flow_data.columns:
+            group_cols.append('report_date')
+        if 'ticker' in qqq_nport_flow_data.columns and qqq_nport_flow_data['ticker'].nunique() > 1:
+            group_cols.append('ticker')
+
+        if group_cols:
+            groups = [grp for _, grp in qqq_nport_flow_data.groupby(group_cols, sort=False)]
+        else:
+            groups = [qqq_nport_flow_data]
+
+        for grp in groups:
+            first_row = grp.iloc[0]
+            report_date_raw = first_row.get('report_date', None)
+            quarter_str = ""
+            obs_str = "N/D"
+            if report_date_raw is not None and not pd.isna(report_date_raw):
+                try:
+                    ts = pd.Timestamp(report_date_raw)
+                    q = (ts.month - 1) // 3 + 1
+                    quarter_str = f"Q{q} {ts.year}"
+                    obs_str = ts.strftime('%Y-%m-%d')
+                except (ValueError, TypeError):
+                    obs_str = str(report_date_raw)[:10]
+
+            filing_raw = first_row.get('filing_date', first_row.get('FILING_DATE', None))
+            if filing_raw is not None and not pd.isna(filing_raw):
+                try:
+                    filing_str = pd.Timestamp(filing_raw).strftime('%Y-%m-%d')
+                except (ValueError, TypeError):
+                    filing_str = str(filing_raw)[:10]
+            else:
+                filing_str = "N/D"
+
+            ticker_str = str(first_row.get('ticker', 'QQQ'))
+            series_str = str(first_row.get('series_id', 'Invesco QQQ Trust, Series 1'))
+
+            if quarter_str:
+                out.append(f"*Trimestre: {quarter_str}*\n")
+            out.append(f"- **Fondo / Serie:** {ticker_str} ({series_str})\n")
+            out.append(f"- **Fecha observacion:** {obs_str}\n")
+            out.append(f"- **Fecha presentacion (filing):** {filing_str}\n\n")
+
+            out.append("| Mes | Ventas (M$) | Redenciones (M$) | Flujo Neto (M$) |\n")
+            out.append("|-----|-------------|------------------|-----------------|\n")
+            for _, row in grp.iterrows():
+                m_val = int(row['month']) if pd.notna(row.get('month')) else 0
+                s_val = row['sales'] / 1e6 if pd.notna(row.get('sales')) else 0.0
+                r_val = row['redemptions'] / 1e6 if pd.notna(row.get('redemptions')) else 0.0
+                n_val = row['net_flow'] / 1e6 if pd.notna(row.get('net_flow')) else 0.0
+                out.append(f"| {m_val} | {s_val:,.2f} | {r_val:,.2f} | {n_val:,.2f} |\n")
+            out.append("\n")
+
         # P3.1 (2026-10-13, auditor): ventas/redenciones y flujo neto
         # se redondean por separado. La resta de las columnas visibles
         # puede diferir 0.01 M$ del flujo neto publicado. Se calcula
@@ -378,10 +427,8 @@ def render_qqq_nport_flow(qqq_nport_flow_data):
                    "por columna puede producir diferencias de 0.01 M$.*\n\n")
     else:
         out.append("## Flujo de Participaciones QQQ (NPORT-P)\n")
-        out.append("*Sin datos NPORT-P de QQQ en esta ejecución.*\n\n")
+        out.append("*Sin datos NPORT-P de QQQ en esta ejecucion.*\n\n")
     return out
-
-
 def render_flujo_sintesis(flow_synthesis):
     """Renderiza la tabla Flujo - Sintesis Descriptiva.
 

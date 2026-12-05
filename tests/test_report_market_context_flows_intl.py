@@ -371,3 +371,45 @@ def test_flujos_primarios_tabla_titulo_y_nota_iwm():
     assert "IWM" in joined
     assert "EE.UU." in joined or "USA" in joined
     assert "europeos" in joined.lower()
+
+def test_qqq_nport_flow_multiples_trimestres_con_identificacion():
+    """Punto 7 (auditoria): cuando hay multiples trimestres/filings de QQQ,
+    se renderiza cada trimestre por separado con identificacion de serie y filing."""
+    df = pd.DataFrame([
+        {"month": 1, "sales": 5.6e10, "redemptions": 4.6e10, "net_flow": 1.0e10,
+         "report_date": "2026-06-30", "ticker": "QQQ"},
+        {"month": 2, "sales": 6.6e10, "redemptions": 5.9e10, "net_flow": 0.7e10,
+         "report_date": "2026-06-30", "ticker": "QQQ"},
+        {"month": 3, "sales": 9.2e10, "redemptions": 9.9e10, "net_flow": -0.7e10,
+         "report_date": "2026-06-30", "ticker": "QQQ"},
+        {"month": 1, "sales": 5.0e10, "redemptions": 4.0e10, "net_flow": 1.0e10,
+         "report_date": "2026-09-30", "ticker": "QQQ", "filing_date": "2026-11-20"},
+        {"month": 2, "sales": 6.0e10, "redemptions": 5.0e10, "net_flow": 1.0e10,
+         "report_date": "2026-09-30", "ticker": "QQQ", "filing_date": "2026-11-20"},
+        {"month": 3, "sales": 7.0e10, "redemptions": 8.0e10, "net_flow": -1.0e10,
+         "report_date": "2026-09-30", "ticker": "QQQ", "filing_date": "2026-11-20"},
+    ])
+    out = "".join(render_qqq_nport_flow(df))
+    assert "Trimestre: Q2 2026" in out
+    assert "Trimestre: Q3 2026" in out
+    assert "Fecha observacion:** 2026-06-30" in out
+    assert "Fecha observacion:** 2026-09-30" in out
+    assert "Fecha presentacion (filing):** 2026-11-20" in out
+    assert "Fondo / Serie:** QQQ" in out
+
+
+def test_nport_position_declara_corte_observacion():
+    """Punto 9 (auditoria): el bloque de posiciones declara su corte de observacion
+    para evitar confusion con flujos N-PORT-P."""
+    df = pd.DataFrame([{
+        "REPORT_DATE": pd.Timestamp("2026-06-30"),
+        "FILING_DATE": pd.Timestamp("2026-08-28"),
+        "REGISTRANT_NAME": "SELECT SECTOR SPDR",
+        "ISSUER_NAME": "Apple Inc",
+        "IDENTIFIER_ISIN": "US0378331005",
+        "PREV_BALANCE": 1000, "BALANCE": 1100,
+        "POSITION_CHANGE": 100, "POSITION_CHANGE_PCT": 10.0,
+    }])
+    out = "".join(render_flujo_posicional_nport(df))
+    assert "Corte de observacion de posiciones: 2026-06-30" in out
+    assert "periodo no sincronizado con flujos" in out
