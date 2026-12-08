@@ -802,14 +802,14 @@ target_session,writer,status,receipt_date,csv_path
 2026-12-07,evidence_matrix,LAGGED,2026-12-04,outputs/history/evidence_matrix.csv
 2026-12-07,holdings_snapshots,SKIP,,outputs/history/holdings_snapshots.csv
 2026-12-07,macro_regime,OK,2026-12-07,outputs/history/macro_regime.csv
-2026-12-07,pcr_history,SKIP,,outputs/history/pcr_history.csv
+2026-12-07,pcr_history,OK,2026-12-07,outputs/history/pcr_history.csv
 2026-12-07,rs_internal,OK,2026-12-07,outputs/history/rs_internal.csv
 2026-12-07,sector_breadth,SKIP,,outputs/history/sector_breadth.csv
 2026-12-07,sector_breadth_momentum,LAGGED,2026-12-04,outputs/history/sector_breadth_momentum.csv
 2026-12-07,sector_concentration,LAGGED,2026-12-04,outputs/history/sector_concentration.csv
 2026-12-07,sector_correlation_summary,OK,2026-12-07,outputs/history/sector_correlation_summary.csv
 2026-12-07,sector_dispersion,OK,2026-12-07,outputs/history/sector_dispersion.csv
-2026-12-07,sector_flow_characteristics,LAGGED,2026-12-04,outputs/history/sector_flow_characteristics.csv
+2026-12-07,sector_flow_characteristics,OK,2026-12-07,outputs/history/sector_flow_characteristics.csv
 2026-12-07,sector_persistence,OK,2026-12-07,outputs/history/sector_persistence.csv
 2026-12-07,sector_rank_deltas,NO_DATE_CHECK,,outputs/history/sector_rank_deltas.csv
 2026-12-07,sector_regime_matrix,LAGGED,2026-12-04,outputs/history/sector_regime_matrix.csv

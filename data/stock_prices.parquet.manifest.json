@@ -2,21 +2,21 @@
   "schema_version": 1,
   "artifact": {
     "path": "data/stock_prices.parquet",
-    "sha256": "9c053ab1d1ed398ff22305f1e48d85712b053a389df5fa919f81b01efddca107",
-    "bytes": 36066482,
-    "written_at": "2026-12-08T00:46:24.727499"
+    "sha256": "25ad0b1a13372807331a823358aa5e5351c4d15f4c502745cca251a40e356159",
+    "bytes": 36063423,
+    "written_at": "2026-12-08T08:28:05.976136"
   },
   "producer": {
     "module": "src.utils",
     "function": "write_artifact_with_manifest",
-    "run_id": "20261208_013706",
+    "run_id": "20261208_091734",
     "source": "yahoo_european_cascade"
   },
   "content": {
-    "rows": 1293,
+    "rows": 1292,
     "cols": 3615,
     "n_tickers": 723,
-    "date_min": "2021-12-07",
+    "date_min": "2021-12-08",
     "date_max": "2026-12-07"
   },
   "temporal": {
@@ -26,12 +26,12 @@
     "last_date": "2026-12-07",
     "expected_session": "2026-12-07",
     "last_date_is_expected_session": true,
-    "pct_dup_last": 0.008532,
-    "close_nan_last": 137,
+    "pct_dup_last": 0.008306,
+    "close_nan_last": 121,
     "n_tickers_expected_last": 723,
-    "n_tickers_with_close_last": 586,
-    "n_tickers_missing_close_last": 137,
-    "coverage_pct_last": 0.810512,
+    "n_tickers_with_close_last": 602,
+    "n_tickers_missing_close_last": 121,
+    "coverage_pct_last": 0.832642,
     "last_row_is_partial": true,
     "effective_session": "2026-12-04",
     "coverage_pct_effective": 0.995851,
@@ -53,8 +53,8 @@
       "LSE": {
         "n": 86,
         "last_closed_session": "2026-12-07",
-        "coverage_at_session": 0.0,
-        "status": "PENDING"
+        "coverage_at_session": 0.186047,
+        "status": "VALID_WITH_MISSING"
       },
       "US_EQUITY": {
         "n": 539,
