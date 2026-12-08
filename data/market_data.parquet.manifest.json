@@ -2,21 +2,21 @@
   "schema_version": 1,
   "artifact": {
     "path": "data/market_data.parquet",
-    "sha256": "60c163ef5e9669bc2cff989445f4d69bafaeca24e195a99e06067f7efa638549",
-    "bytes": 56616651,
-    "written_at": "2026-12-08T08:22:17.785002"
+    "sha256": "2ac79e0ac6912bed3c028e1b2c21fafed2f053c19d6bdba4e8695ca5babe5aed",
+    "bytes": 56606506,
+    "written_at": "2026-12-08T14:31:49.011862"
   },
   "producer": {
     "module": "src.utils",
     "function": "write_artifact_with_manifest",
-    "run_id": "20261208_091734",
+    "run_id": "20261208_152713",
     "source": "yahoo"
   },
   "content": {
-    "rows": 2605,
+    "rows": 2604,
     "cols": 2810,
     "n_tickers": 562,
-    "date_min": "2016-12-07",
+    "date_min": "2016-12-08",
     "date_max": "2026-12-07"
   },
   "temporal": {
