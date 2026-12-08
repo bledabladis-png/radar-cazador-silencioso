@@ -606,7 +606,7 @@ date,sector,delta_1d_ema20,delta_5d_ema20,delta_20d_ema20,delta_1d_ema50,delta_5
 2026-12-02,XLC,0.0,26.3157894736842,52.63157894736841,0.0,10.526315789473678,42.105263157894726,0.0,10.526315789473683,21.052631578947366,Expansión fuerte,Expansión fuerte,Expansión fuerte,True,False
 2026-12-03,XLK,20.0,55.0,55.0,10.0,30.0,20.0,0.0,15.0,-5.0,Expansión fuerte,Expansión fuerte,Expansión fuerte,True,False
 2026-12-03,XLF,-25.000000000000007,-10.0,-40.0,-10.0,0.0,-15.000000000000009,-5.0,-5.0,-20.0,Deterioro fuerte,Estable,Deterioro fuerte,False,True
-2026-12-03,XLV,-10.000000000000009,-10.000000000000009,-40.0,-9.999999999999991,-19.999999999999996,-34.99999999999999,-5.0,-15.0,-25.0,Deterioro fuerte,Deterioro fuerte,Deterioro fuerte,False,True
+2026-12-03,XLV,-10.000000000000009,-10.000000000000009,-40.0,-9.999999999999991,-20.0,-34.99999999999999,-5.0,-15.0,-25.0,Deterioro fuerte,Deterioro fuerte,Deterioro fuerte,False,True
 2026-12-03,XLE,-40.0,25.0,-35.0,-15.0,30.0,-55.0,-15.0,15.0,-25.0,Expansión fuerte,Expansión fuerte,Expansión fuerte,False,False
 2026-12-03,XLY,-5.0,0.0,5.0,-5.0,0.0,5.0,0.0,-5.0,14.999999999999991,Estable,Estable,Deterioro fuerte,False,False
 2026-12-03,XLP,-5.26315789473685,-31.578947368421048,-37.36842105263158,0.0,0.0,-5.789473684210535,-5.26315789473685,0.0,-0.526315789473685,Deterioro fuerte,Estable,Estable,False,True
