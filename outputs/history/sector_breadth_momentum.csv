@@ -632,7 +632,7 @@ date,sector,delta_1d_ema20,delta_5d_ema20,delta_20d_ema20,delta_1d_ema50,delta_5
 2026-12-07,XLE,-15.0,-30.0,20.0,-10.0,-5.0,20.0,0.0,5.000000000000007,5.000000000000007,Deterioro fuerte,Deterioro fuerte,Expansión fuerte,False,True
 2026-12-07,XLY,-10.0,-10.0,-15.0,5.0,-10.0,0.0,0.0,-5.0,0.0,Deterioro fuerte,Deterioro fuerte,Deterioro fuerte,False,True
 2026-12-07,XLP,-5.26315789473685,10.526315789473678,-5.26315789473685,0.0,10.526315789473683,0.0,0.0,0.0,5.26315789473685,Expansión fuerte,Expansión fuerte,Estable,True,False
-2026-12-07,XLI,-19.999999999999996,-14.999999999999991,30.000000000000007,-5.0,10.0,25.0,-4.999999999999993,0.0,15.000000000000009,Deterioro fuerte,Expansión fuerte,Estable,False,True
+2026-12-07,XLI,-20.0,-14.999999999999991,30.000000000000007,-5.0,10.0,25.0,-4.999999999999993,0.0,15.000000000000009,Deterioro fuerte,Expansión fuerte,Estable,False,True
 2026-12-07,XLB,-35.0,-25.0,-10.0,-15.0,0.0,-5.0,-5.0,5.0,-10.0,Deterioro fuerte,Estable,Expansión fuerte,False,True
 2026-12-07,XLU,-5.0,10.0,10.0,0.0,5.0,10.0,0.0,5.0,10.0,Expansión fuerte,Expansión fuerte,Expansión fuerte,True,False
 2026-12-07,XLRE,-10.0,20.0,0.0,-5.0,5.0,10.0,-5.0,5.0,-5.0,Expansión fuerte,Expansión fuerte,Expansión fuerte,True,False
@@ -640,11 +640,22 @@ date,sector,delta_1d_ema20,delta_5d_ema20,delta_20d_ema20,delta_1d_ema50,delta_5
 2026-12-08,XLK,5.0,-30.0,10.0,0.0,-5.0,15.0,5.0,-5.0,0.0,Deterioro fuerte,Deterioro fuerte,Deterioro fuerte,False,True
 2026-12-08,XLF,10.0,-10.0,-40.0,5.0,-5.0,-25.0,0.0,-5.0,-20.0,Deterioro fuerte,Deterioro fuerte,Deterioro fuerte,False,True
 2026-12-08,XLV,-5.0,35.0,-20.0,-5.0,20.0,-30.0,0.0,0.0,-20.0,Expansión fuerte,Expansión fuerte,Estable,False,False
-2026-12-08,XLE,0.0,-50.0,20.0,10.0,-10.0,30.0,0.0,-14.999999999999993,5.000000000000007,Deterioro fuerte,Deterioro fuerte,Deterioro fuerte,False,True
+2026-12-08,XLE,0.0,-50.0,20.0,10.0,-10.0,30.0,0.0,-14.999999999999991,5.000000000000007,Deterioro fuerte,Deterioro fuerte,Deterioro fuerte,False,True
 2026-12-08,XLY,0.0,-5.0,-20.0,-10.0,-20.0,-20.0,-10.0,-15.0,-10.0,Deterioro fuerte,Deterioro fuerte,Deterioro fuerte,False,True
-2026-12-08,XLP,-5.263157894736835,26.315789473684212,-10.526315789473685,-10.526315789473685,-5.263157894736835,-5.263157894736835,0.0,10.526315789473685,5.26315789473685,Expansión fuerte,Deterioro fuerte,Expansión fuerte,True,False
-2026-12-08,XLI,-15.000000000000007,-55.0,-20.0,-4.999999999999993,-9.999999999999993,0.0,0.0,-4.999999999999993,0.0,Deterioro fuerte,Deterioro fuerte,Deterioro moderado,False,True
+2026-12-08,XLP,-5.263157894736835,26.31578947368421,-10.526315789473683,-10.526315789473683,-5.263157894736835,-5.263157894736835,0.0,10.526315789473683,5.26315789473685,Expansión fuerte,Deterioro fuerte,Expansión fuerte,True,False
+2026-12-08,XLI,-15.000000000000009,-55.0,-20.0,-4.999999999999993,-9.999999999999991,0.0,0.0,-4.999999999999993,0.0,Deterioro fuerte,Deterioro fuerte,Deterioro moderado,False,True
 2026-12-08,XLB,-20.0,-35.0,-35.0,-10.0,-10.0,-20.0,-5.0,0.0,-20.0,Deterioro fuerte,Deterioro fuerte,Estable,False,True
-2026-12-08,XLU,-29.999999999999993,-29.999999999999993,-34.99999999999999,-15.0,-10.0,-10.0,0.0,5.0,5.0,Deterioro fuerte,Deterioro fuerte,Expansión fuerte,False,True
+2026-12-08,XLU,-29.999999999999996,-29.999999999999996,-34.99999999999999,-15.0,-10.0,-10.0,0.0,5.0,5.0,Deterioro fuerte,Deterioro fuerte,Expansión fuerte,False,True
 2026-12-08,XLRE,0.0,35.0,-15.0,-5.0,5.0,-10.0,0.0,-5.0,-10.0,Expansión fuerte,Expansión fuerte,Deterioro fuerte,True,False
-2026-12-08,XLC,0.0,-10.526315789473685,10.526315789473678,5.263157894736835,0.0,15.789473684210513,5.26315789473685,5.26315789473685,10.526315789473692,Deterioro fuerte,Estable,Expansión fuerte,False,True
+2026-12-08,XLC,0.0,-10.526315789473683,10.526315789473678,5.263157894736835,0.0,15.789473684210511,5.26315789473685,5.26315789473685,10.526315789473692,Deterioro fuerte,Estable,Expansión fuerte,False,True
+2026-12-09,XLK,5.0,-10.0,10.0,0.0,0.0,15.0,-5.0,-10.0,-5.0,Deterioro fuerte,Estable,Deterioro fuerte,False,True
+2026-12-09,XLF,-5.0,-20.000000000000007,-45.0,0.0,-10.0,-25.0,0.0,-5.0,-15.0,Deterioro fuerte,Deterioro fuerte,Deterioro fuerte,False,True
+2026-12-09,XLV,-10.0,-5.000000000000007,-50.0,-15.0,-15.0,-45.0,5.0,5.0,-20.0,Deterioro fuerte,Deterioro fuerte,Expansión fuerte,False,True
+2026-12-09,XLE,5.0,-55.0,25.0,-5.0,-20.0,20.0,0.0,-19.999999999999993,-4.999999999999993,Deterioro fuerte,Deterioro fuerte,Deterioro fuerte,False,True
+2026-12-09,XLY,0.0,-5.0,-15.0,0.0,-10.0,-20.0,5.0,-5.0,-10.0,Deterioro fuerte,Deterioro fuerte,Deterioro fuerte,False,True
+2026-12-09,XLP,-21.05263157894737,-10.526315789473692,-31.578947368421055,-10.526315789473685,-15.78947368421052,-10.526315789473685,0.0,-5.26315789473685,5.26315789473685,Deterioro fuerte,Deterioro fuerte,Deterioro fuerte,False,True
+2026-12-09,XLI,5.0,-45.0,-15.0,-5.000000000000007,-10.0,-5.000000000000007,9.999999999999993,5.0,9.999999999999993,Deterioro fuerte,Deterioro fuerte,Expansión fuerte,False,True
+2026-12-09,XLB,15.0,-15.0,-20.0,5.000000000000007,0.0,-24.999999999999993,10.0,10.0,-10.0,Deterioro fuerte,Estable,Expansión fuerte,False,True
+2026-12-09,XLU,-20.000000000000007,-65.0,-55.0,10.0,0.0,0.0,-5.0,-5.0,0.0,Deterioro fuerte,Estable,Deterioro fuerte,False,True
+2026-12-09,XLRE,-10.0,5.0,-25.0,-5.0,0.0,-15.0,5.0,0.0,-5.0,Expansión fuerte,Estable,Estable,True,False
+2026-12-09,XLC,-5.263157894736835,-15.78947368421052,5.2631578947368425,-10.526315789473678,-10.526315789473678,0.0,5.263157894736835,10.526315789473685,5.263157894736835,Deterioro fuerte,Deterioro fuerte,Expansión fuerte,False,True
