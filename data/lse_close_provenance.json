@@ -1,14 +1,14 @@
 {
-  "lse_expected_session": "2026-12-09",
+  "lse_expected_session": "2026-12-10",
   "reason": "sin observacion para sesion LSE esperada",
-  "run_id": "20261209_232859",
+  "run_id": "20261211_011225",
   "scraper_available": true,
   "scraper_used": false,
-  "source_commit": "2fefcf0fc80a45c676d4f89c96c8be3713258e11",
+  "source_commit": "d754dc9e92d79cb098dce980ef61a2b7472bd168",
   "source_ref": "main",
   "source_repo": "bledabladis-png/lse-close-scraper",
   "status": "NO_COVERAGE",
-  "target_session": "2026-12-09",
+  "target_session": "2026-12-10",
   "tickers_from_scraper": [],
   "tickers_from_yahoo": [
     "AAF.L",
