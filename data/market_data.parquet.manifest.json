@@ -2,29 +2,29 @@
   "schema_version": 1,
   "artifact": {
     "path": "data/market_data.parquet",
-    "sha256": "25af49ee51be912c9a9eeebecff74314c4fa3c91742600f5857c85a1e3c0468a",
-    "bytes": 56683349,
-    "written_at": "2026-12-12T12:28:20.460712"
+    "sha256": "355a46580e2de94910be40b9a92b1a9ef22aa904996851022e7c78079e121197",
+    "bytes": 56617403,
+    "written_at": "2026-12-14T22:39:27.865883"
   },
   "producer": {
     "module": "src.utils",
     "function": "write_artifact_with_manifest",
-    "run_id": "20261212_132346",
+    "run_id": "20261214_233451",
     "source": "yahoo"
   },
   "content": {
-    "rows": 2606,
+    "rows": 2605,
     "cols": 2810,
     "n_tickers": 562,
-    "date_min": "2016-12-12",
-    "date_max": "2026-12-11"
+    "date_min": "2016-12-14",
+    "date_max": "2026-12-14"
   },
   "temporal": {
     "contract": null
   },
   "quality": {
-    "last_date": "2026-12-11",
-    "expected_session": "2026-12-11",
+    "last_date": "2026-12-14",
+    "expected_session": "2026-12-14",
     "last_date_is_expected_session": true,
     "pct_dup_last": 0.003584,
     "close_nan_last": 4,
@@ -33,7 +33,7 @@
     "n_tickers_missing_close_last": 4,
     "coverage_pct_last": 0.992883,
     "last_row_is_partial": true,
-    "effective_session": "2026-12-11",
+    "effective_session": "2026-12-14",
     "coverage_pct_effective": 0.992883,
     "effective_session_is_fallback": false,
     "status": "VALID_WITH_MISSING",
@@ -58,7 +58,7 @@
       },
       "US_EQUITY": {
         "n": 562,
-        "last_closed_session": "2026-12-11",
+        "last_closed_session": "2026-12-14",
         "coverage_at_session": 0.992883,
         "status": "VALID"
       },
