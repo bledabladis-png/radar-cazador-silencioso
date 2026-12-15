@@ -1,4 +1,4 @@
-﻿import re
+import re
 import sys
 import time
 from datetime import datetime
@@ -61,25 +61,26 @@ def _http_get(url, timeout=60):
 
 
 def _discover_latest_nport_metadata():
-    """Devuelve (report_date, accession_clean) del NPORT-P mas reciente."""
+    """Devuelve (report_date, accession_clean, filing_date) del NPORT-P mas reciente."""
     r = _http_get(SUBMISSIONS_URL)
     data = r.json()
     recent = data.get("filings", {}).get("recent", {})
     forms = recent.get("form", [])
     accs = recent.get("accessionNumber", [])
     reports = recent.get("reportDate", [])
+    filings = recent.get("filingDate", [])
     candidates = []
-    for f, a, rd in zip(forms, accs, reports):
+    for f, a, rd, fd in zip(forms, accs, reports, filings):
         if f != "NPORT-P":
             continue
         if not rd:
             continue
-        candidates.append((rd, a))
+        candidates.append((rd, a, fd))
     if not candidates:
         raise RuntimeError("EDGAR no tiene filings NPORT-P para QQQ")
     candidates.sort(reverse=True)
-    report_date, accession = candidates[0]
-    return report_date, accession.replace("-", "")
+    report_date, accession, filing_date = candidates[0]
+    return report_date, accession.replace("-", ""), filing_date
 
 
 def download_latest_nport_xml(cache_dir=CACHE_DIR, *, force=False):
@@ -173,6 +174,7 @@ def extract_b6_flow(xml_text):
 def main():
     # Fix 2026-09-29: garantizar cache poblado antes de buscar.
     try:
+        _, _, filing_date = _discover_latest_nport_metadata()
         download_latest_nport_xml()
     except Exception as e:
         print(f"ERROR: no se pudo preparar cache NPORT-P: {type(e).__name__}: {e}")
@@ -185,12 +187,13 @@ def main():
     if report_date is None:
         print(f"ERROR: no se puede derivar report_date de {xml_path.name}")
         sys.exit(1)
-    print(f"Leyendo {xml_path} (report_date={report_date}) ...")
+    print(f"Leyendo {xml_path} (report_date={report_date}, filing_date={filing_date}) ...")
     xml_text = xml_path.read_text(encoding='utf-8', errors='ignore')
     df = extract_b6_flow(xml_text)
 
     # Añadir metadatos
     df['report_date'] = report_date
+    df['filing_date'] = filing_date
     df['ticker'] = 'QQQ'
     df['source'] = 'SEC NPORT-P B.6'
 
