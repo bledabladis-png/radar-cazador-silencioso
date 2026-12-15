@@ -121,30 +121,30 @@ def render_mte(mte_result):
         out.append(f"- **Safe Haven Score:** {_f(mte_result.get("shs", 0), ".2f")}\n")
         out.append(f"- **Credit Stress Score:** {_f(mte_result.get("cls", 0), ".2f")} (orientacion: positivo = mayor estres crediticio)\n")
         out.append(f"- **Inflation Pressure Score:** {_f(mte_result.get("ips", 0), ".2f")}\n")
-        # Fix 2026-11-04: exponer mte_state si no es VALID (hallazgo 10.2).
-        # El state interno persiste VALID/DEGRADED/INVALID. El render
-        # publica el estado cuando no es VALID para que el lector sepa
-        # que el escenario se calculo con inputs degradados.
+        # Auditoria (2026-12-15): visibilizar siempre el estado (VALID/OK o DEGRADED/STALE)
+        # para que el consumidor del reporte tenga confirmacion explicita de que los
+        # inputs y precios de futuros fueron validados y estan actualizados.
         _mte_state = mte_result.get('mte_state')
-        if _mte_state and _mte_state != 'VALID':
-            out.append(
-                f"- **MTE Status:** {_mte_state} "
-                "*(escenario calculado con inputs degradados o insuficientes; "
-                "ver Futures Status y cobertura para detalle)*\n")
-        # Fix 2026-10-30: exponer futures_status si no es OK. El state
-        # interno (outputs/state/mte_state.json) declara STALE/UNAVAILABLE
-        # cuando los precios de futuros no estan frescos, pero el reporte
-        # no lo publicaba. El escenario MTE usa futuros como input; el
-        # lector debe saber si estan frescos o no. La confidence no se
-        # degrada por este estado (fix queda fuera del scoring).
+        if _mte_state:
+            if _mte_state == 'VALID':
+                out.append(f"- **MTE Status:** {_mte_state} *(todos los inputs validados y coherentes)*\n")
+            else:
+                out.append(
+                    f"- **MTE Status:** {_mte_state} "
+                    "*(escenario calculado con inputs degradados o insuficientes; "
+                    "ver Futures Status y cobertura para detalle)*\n")
+
         _fut_status = mte_result.get('futures_status')
-        if _fut_status and _fut_status != 'OK':
-            out.append(
-                f"- **Futures Status:** {_fut_status} "
-                "*(inputs de precios de futuros no frescos o ausentes; "
-                "la confidence del escenario NO se degrada por este estado. "
-                "Nota: esto se refiere a la frescura de los precios diarios de los contratos de futuros, "
-                "no al flujo de posiciones CFTC que es semanal y se reporta por separado)*\n")
+        if _fut_status:
+            if _fut_status == 'OK':
+                out.append(f"- **Futures Status:** {_fut_status} *(precios de futuros diarios actualizados)*\n")
+            else:
+                out.append(
+                    f"- **Futures Status:** {_fut_status} "
+                    "*(inputs de precios de futuros no frescos o ausentes; "
+                    "la confidence del escenario NO se degrada por este estado. "
+                    "Nota: esto se refiere a la frescura de los precios diarios de los contratos de futuros, "
+                    "no al flujo de posiciones CFTC que es semanal y se reporta por separado)*\n")
         # Fix 2026-10-30 (clase 1fb791ab): pending_out es el escenario
         # al que se esta transitando. Si no es None, el scenario actual
         # es el estado consolidado y pending es la transicion en curso

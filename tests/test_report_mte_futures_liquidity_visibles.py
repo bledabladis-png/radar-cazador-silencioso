@@ -40,10 +40,16 @@ def test_mte_sin_futures_status_no_pinta_linea():
     assert "Futures Status" not in out
 
 
-def test_mte_futures_status_ok_no_pinta_linea():
-    """Si futures_status == 'OK', no se pinta nada. Es el caso normal."""
+def test_mte_futures_status_ok_pinta_linea():
+    """Si futures_status == 'OK', se publica explicito para certificar inputs al dia."""
     out = "".join(render_mte(_mte_base(futures_status="OK")))
-    assert "Futures Status" not in out
+    assert "Futures Status:** OK" in out
+
+
+def test_mte_state_valid_pinta_linea():
+    """Si mte_state == 'VALID', se publica explicito para certificar inputs validados."""
+    out = "".join(render_mte(_mte_base(mte_state="VALID")))
+    assert "MTE Status:** VALID" in out
 
 
 def test_mte_futures_status_stale_pinta_linea():
