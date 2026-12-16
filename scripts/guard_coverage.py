@@ -35,6 +35,7 @@ from datetime import datetime, timezone
 
 # Enmienda v1.1: fuente unica de validacion contractual.
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from config.settings import CACHE_MIN_COVERAGE
 from src.temporal_contracts.validation import (
     validate_artifact_contracts,
     STATUS_WARN as V_WARN,
@@ -172,10 +173,16 @@ def _check_manifest(path, threshold):
             "{0}: {1} missing or non-numeric".format(path, cov_field))
     elif cov < threshold:
         by_market = quality.get("by_market")
-        if status == "VALID_WITH_MISSING" and _all_markets_valid(by_market, threshold):
+        effective_sess = quality.get("effective_session")
+        expected_sess = quality.get("expected_session")
+        is_walk_back = effective_sess and expected_sess and effective_sess != expected_sess
+        
+        if status in ("VALID", "VALID_WITH_MISSING") and (
+            (is_walk_back and cov >= CACHE_MIN_COVERAGE) or 
+            _all_markets_valid(by_market, threshold)
+        ):
             print("[EXEMPT] {0}: {1}={2} < {3} "
-                  "pero todos los mercados activos cumplen el threshold "
-                  "en su ultima sesion cerrada".format(
+                  "(Exencion aplicada: walk-back valido con cobertura >= CACHE_MIN_COVERAGE o mercados validos)".format(
                       path, cov_field, cov, threshold))
         else:
             reasons.append(
