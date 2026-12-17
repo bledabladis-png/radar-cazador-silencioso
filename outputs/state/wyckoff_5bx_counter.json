@@ -1,12 +1,12 @@
 {
-  "n_confirmed_h20_complete": 68,
-  "n_confirmed_total": 177,
+  "n_confirmed_h20_complete": 69,
+  "n_confirmed_total": 178,
   "min_sessions": 20,
   "by_phase": {
     "ACCUMULATION": 22,
-    "DISTRIBUTION": 46
+    "DISTRIBUTION": 47
   },
-  "reference_date": "2026-12-15",
+  "reference_date": "2026-12-16",
   "threshold_5bx": 550,
   "threshold_reached": false
 }
