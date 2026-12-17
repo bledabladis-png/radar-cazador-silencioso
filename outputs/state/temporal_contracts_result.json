@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "run_id": "20261216_152548",
-  "reference_date": "2026-12-16",
-  "global_last_date": "2026-12-15",
-  "generated_at_utc": "2026-12-16T14:25:48.519835+00:00",
+  "run_id": "20261217_041922",
+  "reference_date": "2026-12-17",
+  "global_last_date": "2026-12-16",
+  "generated_at_utc": "2026-12-17T03:19:22.943867+00:00",
   "contracts_total": 15,
   "summary": {
-    "OK": 8,
-    "STALE": 6,
+    "OK": 7,
+    "STALE": 7,
     "PENDING": 0,
     "INSUFFICIENT": 1,
     "BLOCKED": 0
@@ -15,64 +15,64 @@
   "by_contract": {
     "EQUITY_EOD": {
       "status": "OK",
-      "effective_date": "2026-12-15",
-      "expected_date": "2026-12-15",
+      "effective_date": "2026-12-16",
+      "expected_date": "2026-12-16",
       "lag_days": 0,
       "coverage": 0.9925788497217068
     },
     "INDEX_EOD_USA": {
       "status": "OK",
-      "effective_date": "2026-12-15",
-      "expected_date": "2026-12-15",
+      "effective_date": "2026-12-16",
+      "expected_date": "2026-12-16",
       "lag_days": 0,
       "coverage": 1.0
     },
     "INDEX_EOD_EUROPA": {
       "status": "STALE",
-      "effective_date": "2026-12-15",
-      "expected_date": "2026-12-16",
+      "effective_date": "2026-12-16",
+      "expected_date": "2026-12-17",
       "lag_days": 1,
       "coverage": 1.0
     },
     "INDEX_EOD_COMMODITY": {
       "status": "OK",
-      "effective_date": "2026-12-15",
-      "expected_date": "2026-12-15",
+      "effective_date": "2026-12-16",
+      "expected_date": "2026-12-16",
       "lag_days": 0,
       "coverage": 1.0
     },
     "INDEX_EOD_CURRENCY": {
       "status": "OK",
-      "effective_date": "2026-12-15",
-      "expected_date": "2026-12-15",
+      "effective_date": "2026-12-16",
+      "expected_date": "2026-12-16",
       "lag_days": 0,
       "coverage": 1.0
     },
     "VOLATILITY_INDEX": {
       "status": "OK",
-      "effective_date": "2026-12-15",
-      "expected_date": "2026-12-15",
+      "effective_date": "2026-12-16",
+      "expected_date": "2026-12-16",
       "lag_days": 0,
       "coverage": 1.0
     },
     "RATE_YIELD": {
       "status": "OK",
-      "effective_date": "2026-12-15",
-      "expected_date": "2026-12-15",
+      "effective_date": "2026-12-16",
+      "expected_date": "2026-12-16",
       "lag_days": 0,
       "coverage": 1.0
     },
     "FUTURE_SETTLEMENT": {
       "status": "STALE",
-      "effective_date": "2026-12-15",
-      "expected_date": "2026-12-16",
+      "effective_date": "2026-12-16",
+      "expected_date": "2026-12-17",
       "lag_days": 1,
       "coverage": 1.0
     },
     "FX_DAILY_CUT": {
       "status": "STALE",
-      "effective_date": "2026-12-15",
-      "expected_date": "2026-12-16",
+      "effective_date": "2026-12-16",
+      "expected_date": "2026-12-17",
       "lag_days": 1,
       "coverage": 1.0
     },
@@ -91,22 +91,22 @@
       "coverage": 1.0
     },
     "SSGA_PRIMARY_FLOW": {
-      "status": "OK",
+      "status": "STALE",
       "effective_date": "2026-12-15",
-      "expected_date": "2026-12-15",
-      "lag_days": 0,
+      "expected_date": "2026-12-16",
+      "lag_days": 1,
       "coverage": 1.0
     },
     "FRED_MACRO": {
       "status": "STALE",
-      "effective_date": "2026-12-14",
-      "expected_date": "2026-12-15",
+      "effective_date": "2026-12-15",
+      "expected_date": "2026-12-16",
       "lag_days": 1,
       "coverage": 1.0
     },
     "CFTC_POSITION_FLOW": {
       "status": "OK",
-      "effective_date": "2026-12-08",
+      "effective_date": "2026-12-14",
       "expected_date": "2026-12-01",
       "lag_days": 0,
       "coverage": 1.0
