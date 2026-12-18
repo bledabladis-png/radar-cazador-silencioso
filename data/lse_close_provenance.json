@@ -1,14 +1,14 @@
 {
-  "lse_expected_session": "2026-12-16",
+  "lse_expected_session": "2026-12-17",
   "reason": null,
-  "run_id": "20261217_105125",
+  "run_id": "20261218_103810",
   "scraper_available": true,
   "scraper_used": true,
-  "source_commit": "3d10041d07579debd6ca3c7fc724bf10fd092090",
+  "source_commit": "8519f973e4496f46f3e92e86bce7f0b447695679",
   "source_ref": "main",
   "source_repo": "bledabladis-png/lse-close-scraper",
   "status": "OK",
-  "target_session": "2026-12-16",
+  "target_session": "2026-12-17",
   "tickers_from_scraper": [
     "AAL.L",
     "AZN.L",
