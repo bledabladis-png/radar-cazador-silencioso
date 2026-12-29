@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "run_id": "20261229_054233",
+  "run_id": "20261229_115949",
   "reference_date": "2026-12-29",
   "global_last_date": "2026-12-28",
-  "generated_at_utc": "2026-12-29T04:42:33.892659+00:00",
+  "generated_at_utc": "2026-12-29T10:59:49.618851+00:00",
   "contracts_total": 15,
   "summary": {
-    "OK": 7,
-    "STALE": 6,
+    "OK": 8,
+    "STALE": 5,
     "PENDING": 0,
     "INSUFFICIENT": 2,
     "BLOCKED": 0
@@ -91,10 +91,10 @@
       "coverage": 1.0
     },
     "SSGA_PRIMARY_FLOW": {
-      "status": "STALE",
-      "effective_date": "2026-12-24",
+      "status": "OK",
+      "effective_date": "2026-12-28",
       "expected_date": "2026-12-28",
-      "lag_days": 4,
+      "lag_days": 0,
       "coverage": 1.0
     },
     "FRED_MACRO": {
