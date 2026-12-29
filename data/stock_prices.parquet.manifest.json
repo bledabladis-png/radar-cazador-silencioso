@@ -2,14 +2,14 @@
   "schema_version": 1,
   "artifact": {
     "path": "data/stock_prices.parquet",
-    "sha256": "573a48abbc3bf95ebff3a429bb04ece4bf907b6cc80b25a4091997a5c349d57c",
-    "bytes": 36093030,
-    "written_at": "2026-12-29T13:42:47.460299"
+    "sha256": "5bc6f2110788e98333e84a878d3b4979a4ec1b481fc79e70b6e50ecf67cdb454",
+    "bytes": 36092139,
+    "written_at": "2026-12-29T15:59:45.371127"
   },
   "producer": {
     "module": "src.utils",
     "function": "write_artifact_with_manifest",
-    "run_id": "20261229_143311",
+    "run_id": "20261229_164932",
     "source": "yahoo_european_cascade"
   },
   "content": {

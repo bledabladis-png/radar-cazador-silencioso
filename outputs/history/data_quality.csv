@@ -1655,7 +1655,7 @@ date,source,last_date,age_calendar_days,frequency,freshness,n_total,n_valid,cove
 2026-12-28,CFTC Position Flow,2026-12-21,7.0,cftc,CURRENT,180.0,180.0,1.0,Frescura CFTC (semanal); umbrales en config/settings.FRESHNESS_CFTC,
 2026-12-28,SEC N-PORT (posiciones),2026-06-30,181.0,sec,STALE,26203.0,26203.0,1.0,Posiciones N-PORT. Origen: mensual (SEC); ingesta: trimestral (ZIPs). Latencia ~60d entre cierre y filing. Fecha observacion = cierre trimestre; fecha presentacion = dia del filing,
 2026-12-28,SEC N-PORT-P QQQ (flujos),2026-09-30,89.0,sec,CURRENT,6.0,6.0,1.0,Flujos trimestrales N-PORT-P QQQ (Item B.6),
-2026-12-28,Macro FRED,2026-12-24,4.0,fred,CURRENT,110.0,103.0,0.9363636363636364,Datos macro manuales,1.0
+2026-12-28,Macro FRED,2026-12-28,0.0,fred,CURRENT,110.0,103.0,0.9363636363636364,Datos macro manuales,1.0
 2026-12-28,Sector Concentration,2026-12-24,4.0,daily,RECENT,11.0,11.0,1.0,Concentración y dispersión,1.0
 2026-12-28,Sector Breadth Momentum,2026-12-23,5.0,daily,RECENT,11.0,11.0,1.0,Momentum amplitud,1.0
 2026-12-28,Volatility Structure,2026-12-28,0.0,daily,CURRENT,74.0,74.0,1.0,Estructura volatilidad,1.0
