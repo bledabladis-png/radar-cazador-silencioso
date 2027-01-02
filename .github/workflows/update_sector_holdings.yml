@@ -6,7 +6,7 @@ on:
   workflow_dispatch:               # permite ejecución manual desde GitHub
 
 concurrency:
-  group: update_sector_holdings
+  group: update_index_holdings_csv
   cancel-in-progress: false
 
 jobs:
